@@ -1,0 +1,13 @@
+{
+  "dart.flutterSdkPath": "C:\\Users\\w11\\Desktop\\myapp\\flutter",
+  "dart.sdkPath": "C:\\Users\\w11\\Desktop\\myapp\\flutter\\bin\\cache\\dart-sdk",
+  "search.exclude": {
+    "flutter": true
+  },
+  "files.watcherExclude": {
+    "**/flutter/**": true
+  },
+  "terminal.integrated.env.windows": {
+    "Path": "C:\\Users\\w11\\Desktop\\myapp\\flutter\\bin;${env:Path}"
+  }
+}
